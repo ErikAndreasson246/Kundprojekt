@@ -1,0 +1,9 @@
+.liveRubrik, .merchRubrik {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.bloggRubrik {
+    color: #ff3300;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-decoration-line: underline;
+}
